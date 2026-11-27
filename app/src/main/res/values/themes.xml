@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.NORA" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/nora_teal</item>
+        <item name="colorPrimaryVariant">@color/nora_teal_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/nora_navy</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/nora_teal</item>
+        <item name="android:windowBackground">@color/nora_bg</item>
+    </style>
+</resources>
